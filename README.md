@@ -32,41 +32,41 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-02 by Bangko Sentral ng Pilipinas — 31 rates. Updated 2026-12-02.</summary>
+<summary>Table as text: published 2026-12-03 by Bangko Sentral ng Pilipinas — 31 rates. Updated 2026-12-03.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | PHP | reference | 17.3706 |
-| ARS | PHP | reference | 0.0395 |
-| AUD | PHP | reference | 42.2431 |
-| BHD | PHP | reference | 169.2545 |
-| BND | PHP | reference | 49.1388 |
-| BRL | PHP | reference | 11.4081 |
-| CAD | PHP | reference | 44.7005 |
-| CHF | PHP | reference | 75.3241 |
-| CNY | PHP | reference | 9.5738 |
-| DKK | PHP | reference | 9.2689 |
-| EUR | PHP | reference | 69.2781 |
-| GBP | PHP | reference | 83.0508 |
-| HKD | PHP | reference | 8.1381 |
-| IDR | PHP | reference | 0.0034 |
-| INR | PHP | reference | 0.6897 |
-| JPY | PHP | reference | 0.3967 |
-| KRW | PHP | reference | 0.048 |
-| MXN | PHP | reference | 3.2456 |
-| MYR | PHP | reference | 15.446 |
-| NOK | PHP | reference | 6.4962 |
-| NZD | PHP | reference | 34.5625 |
-| PKR | PHP | reference | 0.231 |
-| SAR | PHP | reference | 16.9976 |
-| SEK | PHP | reference | 6.1865 |
-| SGD | PHP | reference | 49.3288 |
-| SYP | PHP | reference | 0.5249 |
-| THB | PHP | reference | 1.8805 |
-| TWD | PHP | reference | 1.9372 |
-| USD | PHP | reference | 63.792 |
+| AED | PHP | reference | 17.4058 |
+| ARS | PHP | reference | 0.0396 |
+| AUD | PHP | reference | 42.4559 |
+| BHD | PHP | reference | 169.6206 |
+| BND | PHP | reference | 49.2034 |
+| BRL | PHP | reference | 11.4316 |
+| CAD | PHP | reference | 44.923 |
+| CHF | PHP | reference | 75.3003 |
+| CNY | PHP | reference | 9.5967 |
+| DKK | PHP | reference | 9.2725 |
+| EUR | PHP | reference | 69.3001 |
+| GBP | PHP | reference | 83.2049 |
+| HKD | PHP | reference | 8.16 |
+| IDR | PHP | reference | 0.0035 |
+| INR | PHP | reference | 0.6876 |
+| JPY | PHP | reference | 0.3975 |
+| KRW | PHP | reference | 0.0483 |
+| MXN | PHP | reference | 3.2743 |
+| MYR | PHP | reference | 15.3697 |
+| NOK | PHP | reference | 6.5166 |
+| NZD | PHP | reference | 34.7012 |
+| PKR | PHP | reference | 0.2316 |
+| SAR | PHP | reference | 17.0366 |
+| SEK | PHP | reference | 6.1917 |
+| SGD | PHP | reference | 49.3935 |
+| SYP | PHP | reference | 0.5261 |
+| THB | PHP | reference | 1.8796 |
+| TWD | PHP | reference | 1.9395 |
+| USD | PHP | reference | 63.93 |
 | VES | PHP | reference | 0.0686 |
-| ZAR | PHP | reference | 3.6628 |
+| ZAR | PHP | reference | 3.6842 |
 
 </details>
 
